@@ -1,0 +1,15 @@
+[project]
+name = "media-rename"
+version = "0.1.0"
+description = "Renames media files like movies"
+readme = "README.md"
+authors = [{ name = "Maximilian Schmidt", email = "maximilian@schmidt.so" }]
+requires-python = ">=3.13"
+dependencies = []
+
+[project.scripts]
+media-rename = "media_rename:main"
+
+[build-system]
+requires = ["uv_build>=0.8.15,<0.9.0"]
+build-backend = "uv_build"
